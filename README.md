@@ -1,11 +1,27 @@
 # Dos Con Hilo — Creaciones a crochet
 
-Landing page estática creada con HTML semántico, CSS y JavaScript vanilla. No requiere instalación, compilación ni dependencias: abre `index.html` directamente en el navegador.
+Página estática con HTML, CSS y JavaScript. Abre `index.html` o sírvela desde un alojamiento estático; no requiere instalación ni compilación.
 
-## Personalización
+## Contacto y condiciones
 
-1. El logo original está en `assets/Logo.jpeg` y se muestra en el encabezado y el pie de página.
-2. Reemplaza las imágenes de muestra del catálogo por fotografías propias. Los nombres de archivo esperados son `assets/productos/amigurumis.jpg`, `flores.jpg`, `llaveros.jpg`, `personalizados.jpg` y `otras-creaciones.jpg`. Las imágenes actuales son recursos temporales remotos de Unsplash, señalados en cada tarjeta.
-3. Los datos oficiales están configurados en el objeto `CONFIG` de `js/script.js`: WhatsApp `528331701419`, Instagram `dosconhilo` y el perfil de Facebook compartido por la marca. Ahí también puedes cambiar el mensaje predeterminado de WhatsApp.
+Los contactos se configuran en `CONFIG`, al inicio de `js/script.js`. Los enlaces HTML también tienen destinos funcionales sin JavaScript: actualízalos si cambias de contacto.
 
-Todos los puntos de contacto de WhatsApp, Instagram y Facebook se generan desde ese único objeto.
+La sección «Cómo pedir» de `index.html` contiene las condiciones confirmadas: entregas locales en Ciudad Madero, Tampico y Altamira, anticipo del 50% y elaboración a partir de 2 días, sujeta al diseño y disponibilidad.
+
+## Catálogo y exposiciones
+
+Las tarjetas, fechas, descripciones y portadas están en `index.html`. Las galerías y el orden de sus fotos están centralizados en `js/galleries.js`; el atributo `data-exhibition-gallery` de cada tarjeta coincide con su clave. La primera entrada es la primera foto del carrusel.
+
+Las imágenes originales se conservan en `assets/`. La página usa las versiones WebP de `assets/optimized/`: miniaturas para las tarjetas y versiones grandes para la ampliación. Al cambiar una imagen, crea ambas versiones, actualiza sus rutas y dimensiones y revisa el texto alternativo. El atributo `data-full-src` señala la ampliación.
+
+## Antes de publicar
+
+Los metadatos de compartir están en el `<head>`. Reemplaza la ruta relativa de `og:image` por la URL HTTPS absoluta de `assets/social-preview.jpg` en el dominio real y agrega `og:url` y el enlace canonical con ese dominio. No se configura un dominio supuesto.
+
+Las opiniones solo deben añadirse con texto real verificado, su fuente y atribución. No hay opiniones de muestra, puntuaciones inventadas ni conexiones automáticas con redes sociales.
+
+## Verificación
+
+- `node --check js/script.js`
+- `node --check js/galleries.js`
+- Revisar móvil y escritorio, menú, enlaces, apertura/cierre de fotos y navegación por botones, teclado y gestos.

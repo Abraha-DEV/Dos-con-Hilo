@@ -3,13 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Dos Con Hilo — Creaciones a crochet">
+  <meta property="og:description" content="Amigurumis, llaveros y regalos personalizados. Entregas locales en Ciudad Madero, Tampico y Altamira.">
+  <meta property="og:image" content="assets/social-preview.jpg">
+  <meta property="og:image:alt" content="Dos Con Hilo: creaciones a crochet hechas con cariño">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#fff5f8">
-  <meta name="description" content="Dos Con Hilo: creaciones a crochet hechas con dedicación. Explora ideas y consulta tus pedidos personalizados.">
+  <meta name="description" content="Dos Con Hilo: creaciones a crochet hechas con dedicación. Amigurumis y regalos personalizados con entregas en Ciudad Madero, Tampico y Altamira.">
   <title>Dos Con Hilo — Creaciones a crochet</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/galleries.js" defer></script>
   <script src="js/script.js" defer></script>
 </head>
 <body>
@@ -17,13 +26,13 @@
   <header class="site-header" id="inicio">
     <div class="container header-inner">
       <a class="brand" href="#inicio" aria-label="Dos Con Hilo, inicio">
-        <img class="brand-logo" src="assets/Logo.jpeg" alt="Logo de Dos Con Hilo" onerror="this.hidden=true; this.nextElementSibling.hidden=false">
+        <img class="brand-logo" src="assets/optimized/logo-thumb.webp" alt="Logo de Dos Con Hilo" onerror="this.hidden=true; this.nextElementSibling.hidden=false" width="442" height="456" decoding="async" data-full-src="assets/optimized/logo.webp">
         <span class="brand-fallback" hidden><span class="brand-mark" aria-hidden="true">♡</span><span>dos con hilo<small>creaciones a crochet</small></span></span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
       <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
-        <a href="#inicio">Inicio</a><a href="#creaciones">Creaciones</a><a href="#exposiciones">Exposiciones</a><a href="#nosotras">Nosotras</a><a href="#contacto">Contacto</a>
-        <a class="button button-small nav-order" data-whatsapp data-message="Hola, quiero hacer un pedido a Dos Con Hilo." href="#contacto">Haz tu pedido <span aria-hidden="true">↗</span></a>
+        <a href="#inicio">Inicio</a><a href="#creaciones">Creaciones</a><a href="#como-pedir">Cómo pedir</a><a href="#exposiciones">Exposiciones</a><a href="#nosotras">Nosotras</a><a href="#contacto">Contacto</a>
+        <a class="button button-small nav-order" data-whatsapp data-message="Hola, quiero hacer un pedido a Dos Con Hilo." href="https://wa.me/528331701419">Haz tu pedido <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
@@ -36,11 +45,12 @@
           <p class="eyebrow"><span></span> Hecho a mano, con mucho corazón</p>
           <h1>Un poquito de hilo,<br><em>muchísimo amor.</em></h1>
           <p class="hero-text">Pequeñas creaciones tejidas a crochet para regalar, acompañar y llenar de ternura tus días. Cada puntada lleva tiempo, intención y cariño.</p>
-          <div class="hero-actions"><a class="button" href="#creaciones">Descubre las creaciones <span aria-hidden="true">↓</span></a><a class="text-link" data-whatsapp data-message="Hola, quiero hacer un pedido a Dos Con Hilo." href="#contacto">Haz tu pedido <span aria-hidden="true">↗</span></a></div>
+          <div class="hero-actions"><a class="button" href="#creaciones">Descubre las creaciones <span aria-hidden="true">↓</span></a><a class="text-link" data-whatsapp data-message="Hola, quiero hacer un pedido a Dos Con Hilo." href="https://wa.me/528331701419">Haz tu pedido <span aria-hidden="true">↗</span></a></div>
+          <p class="delivery-note">Entregas locales en Ciudad Madero, Tampico y Altamira.</p>
           <div class="hero-note"><span class="note-heart" aria-hidden="true">♡</span><span>Dos manos, un mismo hilo,<br>infinitas formas de crear.</span></div>
         </div>
-        <div class="hero-art reveal" aria-label="Fotografía temporal de una pieza artesanal de crochet">
-          <div class="hero-image-frame"><img src="assets/Conejo.jpeg" alt="Conejo tejido a crochet por Dos Con Hilo" fetchpriority="high"></div>
+        <div class="hero-art reveal" aria-label="Creación artesanal de Dos Con Hilo">
+          <div class="hero-image-frame"><img src="assets/optimized/conejo-thumb.webp" alt="Conejo tejido a crochet por Dos Con Hilo" fetchpriority="high" width="640" height="555" decoding="async" data-full-src="assets/optimized/conejo.webp"></div>
           <div class="round-stamp" aria-hidden="true"><span>hecho con</span><strong>♡</strong><span>por nosotras</span></div>
           <span class="yarn-doodle" aria-hidden="true">〰</span>
         </div>
@@ -52,66 +62,103 @@
       <div class="container">
         <div class="section-heading reveal"><p class="eyebrow">Un mundo de posibilidades</p><h2>Creaciones con <em>hilo y alma</em></h2><p>Explora algunas ideas y cuéntanos qué te gustaría tejer. Cada pieza se conversa y cotiza de forma personalizada.</p></div>
         <div class="product-grid">
-          <article class="product-card reveal"><a class="product-image" href="#contacto" aria-label="Consultar por amigurumis"><img src="assets/Amigurumis.jpeg" alt="Amigurumis tejidos por Dos Con Hilo" loading="lazy"></a><div class="product-info"><span class="product-index">01 / A TU MEDIDA</span><h3>Amigurumis</h3><p>Personajes tejidos con detalle y personalidad. Cuéntanos qué tienes en mente.</p><a data-whatsapp data-message="Hola, me gustaría consultar sobre amigurumis." href="#contacto" class="product-link">Consultar por WhatsApp <span>↗</span></a></div></article>
-          <article class="product-card reveal"><a class="product-image product-image-contain" href="assets/Flores.jpeg" data-lightbox aria-label="Ver imagen ampliada: Flores tejidas"><img src="assets/Flores.jpeg" alt="Flores tejidas a crochet por Dos Con Hilo" loading="lazy"></a><div class="product-info"><span class="product-index">02 / UN DETALLE DURADERO</span><h3>Flores tejidas</h3><p>Un detalle hecho a mano para regalar y conservar en cualquier ocasión.</p><a data-whatsapp data-message="Hola, me gustaría consultar sobre flores tejidas." href="#contacto" class="product-link">Consultar por WhatsApp <span>↗</span></a></div></article>
-          <article class="product-card reveal"><a class="product-image" href="#contacto" aria-label="Consultar por llaveros"><img src="assets/Llaveros.jpeg" alt="Llaveros tejidos por Dos Con Hilo" loading="lazy"></a><div class="product-info"><span class="product-index">03 / PARA LLEVAR CONTIGO</span><h3>Llaveros</h3><p>Pequeños compañeros tejidos para tus llaves, mochila o bolso favorito.</p><a data-whatsapp data-message="Hola, me gustaría consultar sobre llaveros tejidos." href="#contacto" class="product-link">Consultar por WhatsApp <span>↗</span></a></div></article>
-          <article class="product-card reveal"><a class="product-image product-image-contain" href="#contacto" aria-label="Consultar por regalos personalizados"><img src="assets/Regalo%20Personalizado%20Eveey.jpeg" alt="Regalo personalizado tejido por Dos Con Hilo" loading="lazy"></a><div class="product-info"><span class="product-index">04 / PENSADO PARA ALGUIEN</span><h3>Regalos personalizados</h3><p>Una idea especial toma forma con colores y detalles elegidos contigo.</p><a data-whatsapp data-message="Hola, quiero consultar por un regalo personalizado." href="#contacto" class="product-link">Consultar por WhatsApp <span>↗</span></a></div></article>
-          <article class="product-card reveal"><a class="product-image product-image-contain" href="#contacto" aria-label="Consultar otras creaciones a crochet"><img src="assets/Otras%20Creaciones.jpeg" alt="Otras creaciones artesanales a crochet de Dos Con Hilo" loading="lazy"></a><div class="product-info"><span class="product-index">05 / LO QUE IMAGINES</span><h3>Otras creaciones a crochet</h3><p>¿Tienes una idea distinta? Nos encantará escucharla y explorar juntas cómo convertirla en una pieza tejida.</p><a data-whatsapp data-message="Hola, tengo una idea para una creación a crochet." href="#contacto" class="product-link">Cuéntanos tu idea <span>↗</span></a></div></article>
-          <article class="product-card reveal"><a class="product-image product-image-contain" href="assets/Pato%20Hallowen.jpeg" data-lightbox aria-label="Ver imagen ampliada: Especiales por temporada"><img src="assets/Pato%20Hallowen.jpeg" alt="Pato tejido con temática de Halloween por Dos Con Hilo" loading="lazy"></a><div class="product-info"><span class="product-index">06 / EDICIÓN DE TEMPORADA</span><h3>Especiales por Temporada</h3><p>Creaciones temáticas para celebrar cada época del año, como este pato tejido para Halloween.</p><a data-whatsapp data-message="Hola, quiero consultar por los especiales de temporada." href="#contacto" class="product-link">Consultar por WhatsApp <span>↗</span></a></div></article>
+          <article class="product-card reveal"><a class="product-image" href="assets/optimized/amigurumis.webp" aria-label="Ver foto ampliada"><img src="assets/optimized/amigurumis-thumb.webp" alt="Amigurumis tejidos por Dos Con Hilo" loading="lazy" width="640" height="786" decoding="async" data-full-src="assets/optimized/amigurumis.webp"></a><div class="product-info"><span class="product-index">01 / A TU MEDIDA</span><h3>Amigurumis</h3><p>Personajes tejidos con detalle y personalidad. Cuéntanos qué tienes en mente.</p><a data-whatsapp data-message="Hola, me gustaría consultar sobre amigurumis." href="https://wa.me/528331701419" class="product-link">Consultar por WhatsApp <span>↗</span></a></div></article>
+          <article class="product-card reveal"><a class="product-image product-image-contain" href="assets/optimized/flores.webp" data-lightbox aria-label="Ver foto ampliada"><img src="assets/optimized/flores-thumb.webp" alt="Flores tejidas a crochet por Dos Con Hilo" loading="lazy" width="600" height="800" decoding="async" data-full-src="assets/optimized/flores.webp"></a><div class="product-info"><span class="product-index">02 / UN DETALLE DURADERO</span><h3>Flores tejidas</h3><p>Un detalle hecho a mano para regalar y conservar en cualquier ocasión.</p><a data-whatsapp data-message="Hola, me gustaría consultar sobre flores tejidas." href="https://wa.me/528331701419" class="product-link">Consultar por WhatsApp <span>↗</span></a></div></article>
+          <article class="product-card reveal"><a class="product-image" href="assets/optimized/llaveros.webp" aria-label="Ver foto ampliada"><img src="assets/optimized/llaveros-thumb.webp" alt="Llaveros tejidos por Dos Con Hilo" loading="lazy" width="640" height="614" decoding="async" data-full-src="assets/optimized/llaveros.webp"></a><div class="product-info"><span class="product-index">03 / PARA LLEVAR CONTIGO</span><h3>Llaveros</h3><p>Pequeños compañeros tejidos para tus llaves, mochila o bolso favorito.</p><a data-whatsapp data-message="Hola, me gustaría consultar sobre llaveros tejidos." href="https://wa.me/528331701419" class="product-link">Consultar por WhatsApp <span>↗</span></a></div></article>
+          <article class="product-card reveal"><a class="product-image product-image-contain" href="assets/optimized/regalo-personalizado-eveey.webp" aria-label="Ver foto ampliada"><img src="assets/optimized/regalo-personalizado-eveey-thumb.webp" alt="Regalo personalizado tejido por Dos Con Hilo" loading="lazy" width="608" height="800" decoding="async" data-full-src="assets/optimized/regalo-personalizado-eveey.webp"></a><div class="product-info"><span class="product-index">04 / PENSADO PARA ALGUIEN</span><h3>Regalos personalizados</h3><p>Una idea especial toma forma con colores y detalles elegidos contigo.</p><a data-whatsapp data-message="Hola, quiero consultar por un regalo personalizado." href="https://wa.me/528331701419" class="product-link">Consultar por WhatsApp <span>↗</span></a></div></article>
+          <article class="product-card reveal"><a class="product-image product-image-contain" href="assets/optimized/otras-creaciones.webp" aria-label="Ver foto ampliada"><img src="assets/optimized/otras-creaciones-thumb.webp" alt="Otras creaciones artesanales a crochet de Dos Con Hilo" loading="lazy" width="603" height="800" decoding="async" data-full-src="assets/optimized/otras-creaciones.webp"></a><div class="product-info"><span class="product-index">05 / LO QUE IMAGINES</span><h3>Otras creaciones a crochet</h3><p>¿Tienes una idea distinta? Nos encantará escucharla y explorar juntas cómo convertirla en una pieza tejida.</p><a data-whatsapp data-message="Hola, tengo una idea para una creación a crochet." href="https://wa.me/528331701419" class="product-link">Cuéntanos tu idea <span>↗</span></a></div></article>
+          <article class="product-card reveal"><a class="product-image product-image-contain" href="assets/optimized/pato-hallowen.webp" data-lightbox aria-label="Ver foto ampliada"><img src="assets/optimized/pato-hallowen-thumb.webp" alt="Pato tejido con temática de Halloween por Dos Con Hilo" loading="lazy" width="640" height="665" decoding="async" data-full-src="assets/optimized/pato-hallowen.webp"></a><div class="product-info"><span class="product-index">06 / EDICIÓN DE TEMPORADA</span><h3>Especiales por Temporada</h3><p>Creaciones temáticas para celebrar cada época del año, como este pato tejido para Halloween.</p><a data-whatsapp data-message="Hola, quiero consultar por los especiales de temporada." href="https://wa.me/528331701419" class="product-link">Consultar por WhatsApp <span>↗</span></a></div></article>
         </div>
-        <p class="catalog-note">Las fotos identificadas como muestra son temporales; cada pieza se cotiza al conversar los detalles. <span aria-hidden="true">♡</span></p>
+        <p class="catalog-note">Cada pieza es artesanal. Cotizamos tu pedido según el diseño, tamaño y detalles que elijas. <span aria-hidden="true">♡</span></p>
       </div>
     </section>
 
     <section class="exhibitions section-pad" id="exposiciones">
       <div class="container">
         <div class="section-heading reveal">
-          <p class="eyebrow">Nos encontramos pronto</p>
+          <p class="eyebrow">Momentos que compartimos</p>
           <h2>Exposiciones para <em>compartir</em></h2>
-          <p>Muy pronto llevaremos nuestras creaciones a dos exposiciones de emprendedores. Aquí anunciaremos los detalles para que puedas visitarnos.</p>
+          <p>Conoce las exposiciones donde hemos compartido nuestras creaciones a crochet y los momentos que vivimos en cada encuentro.</p>
         </div>
         <div class="exhibition-grid">
           <article class="exhibition-card reveal">
-            <a class="exhibition-image" href="assets/Expo%201.jpeg" data-exhibition-gallery="me-lo-llevo" aria-label="Ver galería de fotos de Me lo llevo Bazar">
-              <img src="assets/Expo%201.jpeg" alt="Dos Con Hilo en su primera exposición de emprendedores" loading="lazy">
+            <a class="exhibition-image exhibition-poster" href="assets/optimized/expo-1.webp" data-exhibition-gallery="me-lo-llevo" aria-label="Ver galería de fotos de Me lo llevo Bazar">
+              <img src="assets/optimized/expo-1-thumb.webp" alt="Dos Con Hilo en su primera exposición de emprendedores" loading="lazy" width="620" height="800" decoding="async" data-full-src="assets/optimized/expo-1.webp">
             </a>
-            <p class="product-index">24 DE OCTUBRE</p>
+            <p class="product-index">01 / 24 DE OCTUBRE DE 2026</p>
             <h3>Me lo llevo Bazar</h3>
-            <p>Nos encuentras en Parque Tenek para compartir nuestras creaciones a crochet.</p>
+            <p>Compartimos nuestras creaciones a crochet en Parque Tenek.</p>
           </article>
           <article class="exhibition-card reveal">
-            <span class="exhibition-number">02</span>
-            <span class="exhibition-icon" aria-hidden="true">♡</span>
-            <p class="product-index">PRÓXIMAMENTE</p>
-            <h3>Segunda exposición</h3>
-            <p>Estamos preparando otra oportunidad para conocer nuestras piezas en persona.</p>
+            <a class="exhibition-image exhibition-poster" href="assets/optimized/mercadito-jaguar-1.webp" data-exhibition-gallery="mercadito-jaguar" aria-label="Ver galería de 9 fotos de Mercadito Jaguar, edición Xantolo">
+              <img src="assets/optimized/mercadito-jaguar-1-thumb.webp" alt="Portada de Mercadito Jaguar, edición Xantolo" loading="lazy" width="620" height="800" decoding="async" data-full-src="assets/optimized/mercadito-jaguar-1.webp">
+            </a>
+            <p class="product-index">02 / 29 DE OCTUBRE DE 2026</p>
+            <h3>Mercadito Jaguar</h3>
+            <p>Participamos en nuestra segunda exposición, edición Xantolo, en la Universidad del Noreste. Compartimos nuestras creaciones y momentos especiales con quienes nos visitaron.</p>
+          </article>
+          <article class="exhibition-card reveal">
+            <a class="exhibition-image exhibition-poster" href="assets/optimized/mercadito-huasteco.webp" aria-label="Ver cartel de Mercadito Huasteco">
+              <img src="assets/optimized/mercadito-huasteco-thumb.webp" alt="Cartel de Mercadito Huasteco, 1 de noviembre de 2026 en la Laguna del Carpintero" loading="lazy" width="605" height="800" decoding="async" data-full-src="assets/optimized/mercadito-huasteco.webp">
+            </a>
+            <p class="product-index">03 / 1 DE NOVIEMBRE DE 2026</p>
+            <h3>Mercadito Huasteco</h3>
+            <p>Compartimos nuestras creaciones a crochet en la Laguna del Carpintero, en Tampico, Tamaulipas.</p>
+          </article>
+          <article class="exhibition-card reveal">
+            <a class="exhibition-image exhibition-poster" href="assets/optimized/bazar-navidad-1.webp" data-exhibition-gallery="bazar-navidad" aria-label="Ver galería de 7 fotos de Me lo llevo Bazar, edición Navidad">
+              <img src="assets/optimized/bazar-navidad-1-thumb.webp" alt="Portada de Me lo llevo Bazar, edición Navidad, en Parque Tenek" loading="lazy" width="626" height="800" decoding="async" data-full-src="assets/optimized/bazar-navidad-1.webp">
+            </a>
+            <p class="product-index">04 / 29 DE NOVIEMBRE DE 2026</p>
+            <h3>Me lo llevo Bazar · Navidad</h3>
+            <p>Participamos en la edición Navidad de Me lo llevo Bazar, en Parque Tenek, con creaciones tejidas para compartir y regalar.</p>
           </article>
         </div>
-        <p class="exhibitions-note">¿Quieres saber cuándo estaremos? <a data-whatsapp data-message="Hola, me gustaría saber cuándo serán las próximas exposiciones de Dos Con Hilo." href="#contacto">Pregúntanos por WhatsApp <span aria-hidden="true">↗</span></a></p>
+        <p class="exhibitions-note">¿Quieres saber cuándo estaremos? <a data-whatsapp data-message="Hola, me gustaría saber cuándo serán las próximas exposiciones de Dos Con Hilo." href="https://wa.me/528331701419">Pregúntanos por WhatsApp <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+    <section class="ordering section-pad" id="como-pedir" aria-labelledby="ordering-title">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">De tu idea a tus manos</p><h2 id="ordering-title">Cómo hacer <em>tu pedido</em></h2><p>Creaciones personalizadas y entregas locales en Ciudad Madero, Tampico y Altamira.</p></div>
+        <ol class="order-steps">
+          <li><h3>Cuéntanos tu idea</h3><p>Envíanos por WhatsApp el diseño, los colores y la fecha en que necesitas tu pieza.</p></li>
+          <li><h3>Confirmamos tu pedido</h3><p>Acordamos los detalles, el precio y la fecha de entrega. Para iniciar pedimos un anticipo del 50% del total.</p></li>
+          <li><h3>Tejemos y entregamos</h3><p>La elaboración es a partir de 2 días, según el diseño. Coordinamos contigo la entrega local.</p></li>
+        </ol>
+        <div class="faq"><h3>Preguntas frecuentes</h3>
+          <details><summary>¿Con cuánta anticipación debo pedir?</summary><p>El tiempo de elaboración es a partir de 2 días. Antes de confirmar tu pedido te indicamos el plazo según el diseño y la disponibilidad.</p></details>
+          <details><summary>¿Cuánto debo dar de anticipo?</summary><p>Solicitamos el 50% del valor total para iniciar tu pedido. Los detalles de pago se acuerdan por WhatsApp.</p></details>
+          <details><summary>¿Dónde entregan? ¿Hacen envíos?</summary><p>Por el momento hacemos entregas locales en Ciudad Madero, Tampico y Altamira. Acordamos contigo el punto y horario de entrega.</p></details>
+          <details><summary>¿Puedo elegir colores y diseño?</summary><p>Sí. Cuéntanos tu idea para acordar los colores, el tamaño y los detalles antes de cotizar.</p></details>
+          <details><summary>¿Cuáles son las medidas, materiales y cuidados?</summary><p>Dependen de la pieza. Al cotizar, pregúntanos por sus medidas, materiales y recomendaciones de cuidado para el diseño que elijas.</p></details>
+        </div>
+        <div class="order-action"><a class="button" data-whatsapp data-message="Hola, quiero cotizar una pieza. Mi idea es: " href="https://wa.me/528331701419">Cotiza tu idea por WhatsApp ↗</a></div>
       </div>
     </section>
 
     <section class="story section-pad" id="nosotras">
       <div class="container story-grid">
-        <div class="story-visual reveal"><div class="story-photo"><img src="assets/Nosotras%20Frida%20y%20Andy.jpg" alt="Frida y Andy, las emprendedoras detrás de Dos Con Hilo" loading="lazy"></div><span class="story-scribble" aria-hidden="true">♡</span></div>
+        <div class="story-visual reveal"><div class="story-photo"><img src="assets/optimized/nosotras-frida-y-andy-thumb.webp" alt="Frida y Andy, las emprendedoras detrás de Dos Con Hilo" loading="lazy" width="640" height="800" decoding="async" data-full-src="assets/optimized/nosotras-frida-y-andy.webp"></div><span class="story-scribble" aria-hidden="true">♡</span></div>
         <div class="story-copy reveal"><p class="eyebrow">Detrás de cada puntada</p><h2>Hola, somos<br><em>Dos con hilo</em></h2><p>Un proyecto creado por las hermanas Fri y Andy, apasionadas por el tejido a crochet. Nos especializamos en la creación de amigurumis y llaveros elaborados de forma 100% artesanal. Creemos firmemente en el valor de lo hecho a mano, poniendo el corazón y muchas ideas en cada hilo para ofrecerte detalles especiales y únicos.</p><div class="story-signature"><span class="signature-line"></span><span>— DOS CON HILO —</span><span class="signature-heart">♡</span></div></div>
       </div>
     </section>
 
-    <section class="custom section-pad" id="personalizados"><div class="custom-thread" aria-hidden="true">〰</div><div class="container custom-inner reveal"><p class="eyebrow">Una idea puede convertirse en hilo</p><h2>¿Lo imaginaste?<br><em>Podemos tejerlo.</em></h2><p>Hablemos de diseños, colores y regalos personalizados. Cuéntanos para quién es y qué te gustaría crear; juntas le damos forma a la idea.</p><a class="button button-light" data-whatsapp data-message="Hola, tengo una idea para un pedido personalizado." href="#contacto">Platiquemos tu idea <span aria-hidden="true">↗</span></a><span class="custom-heart heart-left" aria-hidden="true">♡</span><span class="custom-heart heart-right" aria-hidden="true">♡</span></div></section>
+    <section class="custom section-pad" id="personalizados"><div class="custom-thread" aria-hidden="true">〰</div><div class="container custom-inner reveal"><p class="eyebrow">Una idea puede convertirse en hilo</p><h2>¿Lo imaginaste?<br><em>Podemos tejerlo.</em></h2><p>Hablemos de diseños, colores y regalos personalizados. Cuéntanos para quién es y qué te gustaría crear; juntas le damos forma a la idea.</p><a class="button button-light" data-whatsapp data-message="Hola, tengo una idea para un pedido personalizado." href="https://wa.me/528331701419">Platiquemos tu idea <span aria-hidden="true">↗</span></a><span class="custom-heart heart-left" aria-hidden="true">♡</span><span class="custom-heart heart-right" aria-hidden="true">♡</span></div></section>
 
-    <section class="contact section-pad" id="contacto"><div class="container contact-grid"><div class="contact-copy reveal"><p class="eyebrow">Nos encantará leerte</p><h2>¿Tejemos algo <em>juntas?</em></h2><p>Escríbenos para consultar una idea, conocer opciones o empezar tu pedido. Estamos para ayudarte a darle forma.</p><div class="contact-actions"><a class="button" data-whatsapp data-message="Hola, quiero hacer una consulta a Dos Con Hilo." href="#contacto"><svg class="icon icon-whatsapp" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l6-1.6A11.8 11.8 0 0 0 23.4 11a11.7 11.7 0 0 0-2.9-7.5ZM12 21a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6 0-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1-1.1 2.5s1.1 2.9 1.2 3.1c.2.2 2.2 3.3 5.3 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2.1-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg> Escríbenos por WhatsApp</a><a class="social-link" data-instagram href="#contacto"><svg class="icon instagram-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-dot" cx="18" cy="6" r="1"/></svg> Síguenos en Instagram <span aria-hidden="true">↗</span></a><a class="social-link" data-facebook href="#contacto"><svg class="icon facebook-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2v2.3H7.7v3.1h2.7v8h3.1Z"/></svg> Encuéntranos en Facebook <span aria-hidden="true">↗</span></a></div></div><div class="contact-card reveal"><span class="contact-card-heart" aria-hidden="true">♡</span><p>Una idea, una pregunta,<br>un regalo especial…</p><strong>Todo empieza con un hola.</strong><span class="contact-card-rule"></span><span class="contact-card-brand">Dos Con Hilo · Creaciones a crochet</span></div></div></section>
+    <section class="contact section-pad" id="contacto"><div class="container contact-grid"><div class="contact-copy reveal"><p class="eyebrow">Nos encantará leerte</p><h2>¿Tejemos algo <em>juntas?</em></h2><p>Escríbenos para consultar una idea, conocer opciones o empezar tu pedido. Estamos para ayudarte a darle forma.</p><div class="contact-actions"><a class="button" data-whatsapp data-message="Hola, quiero hacer una consulta a Dos Con Hilo." href="https://wa.me/528331701419"><svg class="icon icon-whatsapp" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l6-1.6A11.8 11.8 0 0 0 23.4 11a11.7 11.7 0 0 0-2.9-7.5ZM12 21a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6 0-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1-1.1 2.5s1.1 2.9 1.2 3.1c.2.2 2.2 3.3 5.3 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2.1-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg> Escríbenos por WhatsApp</a><a class="social-link" data-instagram href="https://www.instagram.com/dosconhilo/"><svg class="icon instagram-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-dot" cx="18" cy="6" r="1"/></svg> Síguenos en Instagram <span aria-hidden="true">↗</span></a><a class="social-link" data-facebook href="https://www.facebook.com/share/1FGAv4Yr2a/"><svg class="icon facebook-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2v2.3H7.7v3.1h2.7v8h3.1Z"/></svg> Encuéntranos en Facebook <span aria-hidden="true">↗</span></a></div></div><div class="contact-card reveal"><span class="contact-card-heart" aria-hidden="true">♡</span><p>Una idea, una pregunta,<br>un regalo especial…</p><strong>Todo empieza con un hola.</strong><span class="contact-card-rule"></span><span class="contact-card-brand">Dos Con Hilo · Creaciones a crochet</span></div></div></section>
   </main>
 
-  <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="#inicio" aria-label="Dos Con Hilo, volver al inicio"><img class="brand-logo" src="assets/Logo.jpeg" alt="Logo de Dos Con Hilo" onerror="this.hidden=true; this.nextElementSibling.hidden=false"><span class="brand-fallback" hidden><span class="brand-mark" aria-hidden="true">♡</span><span>dos con hilo<small>creaciones a crochet</small></span></span></a><div class="footer-title"><strong>Dos Con Hilo</strong><span>Creaciones a crochet</span></div><nav class="footer-nav" aria-label="Navegación del pie de página"><a href="#inicio">Inicio</a><a href="#creaciones">Creaciones</a><a href="#exposiciones">Exposiciones</a><a href="#nosotras">Nosotras</a><a href="#contacto">Contacto</a></nav><div class="footer-social"><a data-instagram href="#contacto" aria-label="Instagram de Dos Con Hilo"><svg class="icon instagram-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-dot" cx="18" cy="6" r="1"/></svg></a><a data-facebook href="#contacto" aria-label="Facebook de Dos Con Hilo"><svg class="icon facebook-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2v2.3H7.7v3.1h2.7v8h3.1Z"/></svg></a><a data-whatsapp href="#contacto" aria-label="WhatsApp de Dos Con Hilo"><svg class="icon icon-whatsapp" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l6-1.6A11.8 11.8 0 0 0 23.4 11a11.7 11.7 0 0 0-2.9-7.5ZM12 21a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6 0-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1-1.1 2.5s1.1 2.9 1.2 3.1c.2.2 2.2 3.3 5.3 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2.1-1.4.3-.7.3-1.4.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg></a></div></div><div class="container footer-bottom"><span>© <span id="current-year"></span> Dos Con Hilo</span><span>Hecho con cariño, puntada a puntada <span aria-hidden="true">♡</span></span></div></footer>
+  <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="#inicio" aria-label="Dos Con Hilo, volver al inicio"><img class="brand-logo" src="assets/optimized/logo-thumb.webp" alt="Logo de Dos Con Hilo" onerror="this.hidden=true; this.nextElementSibling.hidden=false" width="442" height="456" decoding="async" data-full-src="assets/optimized/logo.webp"><span class="brand-fallback" hidden><span class="brand-mark" aria-hidden="true">♡</span><span>dos con hilo<small>creaciones a crochet</small></span></span></a><div class="footer-title"><strong>Dos Con Hilo</strong><span>Creaciones a crochet</span></div><nav class="footer-nav" aria-label="Navegación del pie de página"><a href="#inicio">Inicio</a><a href="#creaciones">Creaciones</a><a href="#como-pedir">Cómo pedir</a><a href="#exposiciones">Exposiciones</a><a href="#nosotras">Nosotras</a><a href="#contacto">Contacto</a></nav><div class="footer-social"><a data-instagram href="https://www.instagram.com/dosconhilo/" aria-label="Instagram de Dos Con Hilo"><svg class="icon instagram-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-dot" cx="18" cy="6" r="1"/></svg></a><a data-facebook href="https://www.facebook.com/share/1FGAv4Yr2a/" aria-label="Facebook de Dos Con Hilo"><svg class="icon facebook-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2v2.3H7.7v3.1h2.7v8h3.1Z"/></svg></a><a data-whatsapp href="https://wa.me/528331701419" aria-label="WhatsApp de Dos Con Hilo"><svg class="icon icon-whatsapp" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l6-1.6A11.8 11.8 0 0 0 23.4 11a11.7 11.7 0 0 0-2.9-7.5ZM12 21a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6 0-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1-1.1 2.5s1.1 2.9 1.2 3.1c.2.2 2.2 3.3 5.3 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2.1-1.4.3-.7.3-1.4.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg></a></div></div><div class="container footer-bottom"><span>© <span id="current-year"></span> Dos Con Hilo</span><span>Hecho con cariño, puntada a puntada <span aria-hidden="true">♡</span></span></div></footer>
   <dialog class="image-lightbox" aria-label="Galería de fotos">
     <button class="lightbox-close" type="button" aria-label="Cerrar imagen">×</button>
     <button class="lightbox-nav lightbox-previous" type="button" aria-label="Foto anterior">‹</button>
     <img class="lightbox-image" alt="">
     <p class="lightbox-caption"></p>
     <button class="lightbox-nav lightbox-next" type="button" aria-label="Foto siguiente">›</button>
+    <p class="lightbox-status" role="status" aria-live="polite"></p>
     <p class="lightbox-count" aria-live="polite"></p>
   </dialog>
-  <a class="floating-whatsapp" data-whatsapp data-message="Hola, quiero hacer una consulta a Dos Con Hilo." href="#contacto" aria-label="Contactar a Dos Con Hilo por WhatsApp"><svg class="icon icon-whatsapp" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l6-1.6A11.8 11.8 0 0 0 23.4 11a11.7 11.7 0 0 0-2.9-7.5ZM12 21a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6 0-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1-1.1 2.5s1.1 2.9 1.2 3.1c.2.2 2.2 3.3 5.3 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2.1-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg></a>
+  <a class="floating-whatsapp" data-whatsapp data-message="Hola, quiero hacer una consulta a Dos Con Hilo." href="https://wa.me/528331701419" aria-label="Contactar a Dos Con Hilo por WhatsApp"><svg class="icon icon-whatsapp" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l6-1.6A11.8 11.8 0 0 0 23.4 11a11.7 11.7 0 0 0-2.9-7.5ZM12 21a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6 0-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1-1.1 2.5s1.1 2.9 1.2 3.1c.2.2 2.2 3.3 5.3 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2.1-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg></a>
 </body>
 </html>

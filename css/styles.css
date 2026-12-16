@@ -910,8 +910,8 @@ h1 em,h2 em {
 }
 
 .reveal {
-  opacity:0;
-  transform:translateY(17px);
+  opacity:1;
+  transform:none;
   transition:opacity .65s ease,transform .65s ease
 }
 
@@ -1685,4 +1685,80 @@ h1 em,h2 em {
     height: 175px;
     margin: -27px -24px 20px;
   }
+}
+
+/* Lectura, pedidos y galerías. */
+a:focus-visible, button:focus-visible, summary:focus-visible { outline:3px solid var(--brown); outline-offset:4px; }
+.product-info p,.story-copy>p:not(.eyebrow),.contact-copy>p:not(.eyebrow),.exhibition-card>p:last-child,.section-heading>p:last-child { font-size:15px; }
+.product-link,.social-link,.text-link { font-size:14px; min-height:44px; }
+.product-index { font-size:11px; }
+.button { font-size:14px; }
+.delivery-note { margin:22px 0 0; font-size:14px; color:var(--brown); }
+.exhibition-image.exhibition-poster { height:340px; background:var(--bg); }
+.exhibition-poster img { object-fit:contain; }
+.gallery-badge { position:absolute; bottom:12px; right:12px; padding:7px 12px; border-radius:4px; background:var(--brown); color:white; font-size:13px; }
+.ordering { background:var(--blush); }
+.order-steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; padding-left:24px; }
+.order-steps li { padding:20px; }
+.order-steps h3,.faq>h3 { font-family:var(--serif); font-size:24px; }
+.order-steps p { font-size:15px; }
+.faq { max-width:760px; margin:40px auto 0; }
+.faq details { padding:16px 0; border-bottom:1px solid #d8bdc8; }
+.faq summary { cursor:pointer; font-weight:700; min-height:32px; }
+.faq details p { margin:12px 0 0; }
+.order-action { text-align:center; margin-top:32px; }
+.lightbox-status { text-align:center; font-size:14px; max-width:540px; margin:8px auto; }
+.lightbox-nav,.lightbox-close { min-width:44px; min-height:44px; }
+.image-lightbox { box-sizing:border-box; overflow:auto; }
+.lightbox-image { max-width:100%; }
+@media(max-width:1100px) and (min-width:681px) { .site-nav { gap:12px; } .site-nav>a:not(.button) { font-size:11px; } .brand { min-width:70px; } }
+@media(max-width:680px) {
+  .order-steps { grid-template-columns:1fr; gap:0; }
+  .order-steps li { padding:12px; }
+  .product-info h3 { font-size:23px; }
+  .product-info p { min-height:0; }
+  .product-info { padding:20px; }
+  .hero-actions .button,.button,.text-link { font-size:14px; }
+  .product-image { height:220px; }
+  .exhibition-image.exhibition-poster { height:330px; }
+  .catalog-note,.footer-nav a,.footer-bottom { font-size:12px; }
+  .footer-nav { flex-wrap:wrap; }
+  .image-lightbox { max-height:calc(100dvh - 24px); padding:48px 16px 16px; }
+  .lightbox-close { top:4px; right:4px; }
+}
+@media(max-width:480px) { .product-grid { grid-template-columns:1fr; } }
+
+/* Navegación y pie de página con mayor tamaño y espacio. */
+.header-inner { min-height:96px; height:auto; padding-block:12px; gap:24px; }
+.brand-logo { width:68px; height:68px; }
+.site-nav { gap:24px; flex-wrap:wrap; justify-content:flex-end; }
+.site-nav>a:not(.button) { font-size:16px; min-height:44px; display:inline-flex; align-items:center; }
+.site-nav .button { min-height:48px; font-size:15px; }
+html { scroll-padding-top:112px; }
+.footer-main { min-height:200px; padding-block:36px; gap:28px; flex-wrap:wrap; }
+.footer-brand .brand-logo { width:92px; height:92px; }
+.footer-title strong { font-size:26px; }
+.footer-title span { font-size:13px; letter-spacing:.08em; }
+.footer-nav { flex-wrap:wrap; gap:12px 24px; }
+.footer-nav a { font-size:16px; min-height:44px; display:inline-flex; align-items:center; }
+.footer-social { gap:12px; }
+.footer-social a { width:46px; height:46px; }
+.footer-bottom { min-height:70px; padding-block:16px; font-size:14px; gap:16px; flex-wrap:wrap; }
+@media(min-width:681px) and (max-width:1100px) {
+ .site-nav { gap:8px 18px; flex:1; }
+ .site-nav>a:not(.button) { font-size:15px; }
+ .brand { min-width:70px; }
+ html { scroll-padding-top:164px; }
+}
+@media(max-width:680px) {
+ .header-inner { min-height:82px; padding-block:10px; }
+ .brand-logo { width:60px; height:60px; }
+ .site-nav { top:82px; max-height:calc(100dvh - 82px); overflow-y:auto; }
+ .site-nav>a:not(.button) { font-size:16px; min-height:48px; }
+ html { scroll-padding-top:100px; }
+ .footer-main { padding-block:32px; gap:22px; }
+ .footer-title strong { font-size:24px; }
+ .footer-nav { width:100%; gap:8px 22px; }
+ .footer-nav a { font-size:16px; }
+ .footer-bottom { font-size:13px; }
 }

@@ -2,7 +2,7 @@
 const CONFIG = {
   whatsappNumber: "528331701419", // Código de país + número, solo dígitos
   instagramUsername: "dosconhilo", // Usuario sin @
-  instagramUrl: "https://www.instagram.com/dosconhilo?rpxt=cGxhbXlldTZuNjZt",
+  instagramUrl: "https://www.instagram.com/dosconhilo/",
   facebookUrl: "https://www.facebook.com/share/1FGAv4Yr2a/",
   whatsappMessage: "Hola, quiero hacer una consulta a Dos Con Hilo."
 };
@@ -87,16 +87,17 @@ if (lightbox) {
   const closeButton = lightbox.querySelector(".lightbox-close");
   const previousButton = lightbox.querySelector(".lightbox-previous");
   const nextButton = lightbox.querySelector(".lightbox-next");
-  const exhibitionPhotos = Array.from({ length: 6 }, (_, index) => ({
-    src: `assets/MLBZ${index + 1}.jpeg`,
-    alt: `Me lo llevo Bazar, foto ${index + 1} de 6`,
-  }));
+  const exhibitionGalleries = window.EXHIBITION_GALLERIES || {};
   let activePhotos = [];
   let activePhotoIndex = 0;
+  const status = lightbox.querySelector(".lightbox-status");
+  lightboxImage.addEventListener("load", () => { status.textContent = ""; });
+  lightboxImage.addEventListener("error", () => { status.textContent = "No se pudo cargar la foto. Intenta con otra imagen o vuelve a abrir la galería."; });
 
   const showPhoto = (index) => {
     activePhotoIndex = (index + activePhotos.length) % activePhotos.length;
     const photo = activePhotos[activePhotoIndex];
+    status.textContent = "Cargando foto…";
     lightboxImage.src = photo.src;
     lightboxImage.alt = photo.alt;
     lightboxCaption.textContent = photo.alt;
@@ -110,17 +111,43 @@ if (lightbox) {
   document.querySelectorAll(".product-image, .exhibition-image").forEach((imageLink) => {
     imageLink.setAttribute("aria-haspopup", "dialog");
     imageLink.addEventListener("click", (event) => {
+      if (typeof lightbox.showModal !== "function") return;
       event.preventDefault();
       const image = imageLink.querySelector("img");
       if (!image) return;
-      activePhotos = imageLink.hasAttribute("data-exhibition-gallery")
-        ? exhibitionPhotos
-        : [{ src: image.currentSrc || image.src, alt: image.alt }];
+      activePhotos = exhibitionGalleries[imageLink.dataset.exhibitionGallery]
+        || [{ src: image.dataset.fullSrc || image.currentSrc || image.src, alt: image.alt }];
       showPhoto(0);
       lightbox.showModal();
     });
   });
 
+  document.querySelectorAll("[data-exhibition-gallery]").forEach((link) => {
+    const photos = exhibitionGalleries[link.dataset.exhibitionGallery];
+    if (!photos) return;
+    const badge = document.createElement("span");
+    badge.className = "gallery-badge";
+    badge.textContent = `Ver fotos · ${photos.length}`;
+    link.append(badge);
+  });
+  lightbox.addEventListener("keydown", (event) => {
+    if (!lightbox.open || activePhotos.length < 2) return;
+    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+      event.preventDefault();
+      showPhoto(activePhotoIndex + (event.key === "ArrowRight" ? 1 : -1));
+    }
+  });
+  let touchStart = null;
+  lightboxImage.addEventListener("touchstart", (event) => {
+    touchStart = event.touches.length === 1 ? { x: event.touches[0].clientX, y: event.touches[0].clientY } : null;
+  }, { passive: true });
+  lightboxImage.addEventListener("touchend", (event) => {
+    if (!touchStart || activePhotos.length < 2) return;
+    const dx = event.changedTouches[0].clientX - touchStart.x;
+    const dy = event.changedTouches[0].clientY - touchStart.y;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) showPhoto(activePhotoIndex + (dx < 0 ? 1 : -1));
+    touchStart = null;
+  }, { passive: true });
   previousButton.addEventListener("click", () => showPhoto(activePhotoIndex - 1));
   nextButton.addEventListener("click", () => showPhoto(activePhotoIndex + 1));
   closeButton.addEventListener("click", () => lightbox.close());
@@ -128,6 +155,7 @@ if (lightbox) {
     if (event.target === lightbox) lightbox.close();
   });
   lightbox.addEventListener("close", () => {
+    status.textContent = "";
     lightboxImage.removeAttribute("src");
     lightboxCaption.textContent = "";
     lightboxCount.textContent = "";
