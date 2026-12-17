@@ -6,7 +6,7 @@ Página estática con HTML, CSS y JavaScript. Abre `index.html` o sírvela desde
 
 Los contactos se configuran en `CONFIG`, al inicio de `js/script.js`. Los enlaces HTML también tienen destinos funcionales sin JavaScript: actualízalos si cambias de contacto.
 
-La sección «Cómo pedir» de `index.html` contiene las condiciones confirmadas: entregas locales en Ciudad Madero, Tampico y Altamira, anticipo del 50% y elaboración a partir de 2 días, sujeta al diseño y disponibilidad.
+La sección «Cómo pedir» de `index.html` contiene las condiciones confirmadas: entregas locales en Ciudad Madero y Tampico, anticipo del 50% y entrega entre 5 y 10 días a partir del día del pedido.
 
 ## Catálogo y exposiciones
 
