@@ -25,3 +25,9 @@ Las opiniones solo deben añadirse con texto real verificado, su fuente y atribu
 - `node --check js/script.js`
 - `node --check js/galleries.js`
 - Revisar móvil y escritorio, menú, enlaces, apertura/cierre de fotos y navegación por botones, teclado y gestos.
+
+## Brochure digital de enlaces
+
+`enlaces/index.html` es una tarjeta digital independiente para la biografía de Instagram o para compartir por WhatsApp. Usa el logo y las fotos locales, enlaza al sitio y al catálogo con rutas relativas e incluye WhatsApp, Instagram y Facebook. El botón de compartir usa el menú nativo cuando está disponible, o copia el enlace con una alternativa manual.
+
+Publica la carpeta `enlaces/` junto con el sitio y `assets/`. La dirección será `/enlaces/` bajo el dominio del sitio. El botón de compartir requiere abrir esa dirección publicada; no comparte rutas locales `file:`. Al configurar el dominio, sustituye también el `og:image` de esta página por su URL HTTPS absoluta.
